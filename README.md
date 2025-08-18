@@ -128,6 +128,11 @@ This repository provides a Python script (`hyperv.py`) that integrates with Ansi
 - It is gathered the 'Name', 'ComputerName', 'VMId' and 'Stat' (in text-mode).
 - Gathering all available data from the `Get-VM` command proved to be a bit slow when converting it back to json.
 
+### Python rules evaluation
+
+- The `hyperv.py`script uses python `ast.literal_eval` to evaluate filters and groups rules.
+- It is really unsafe, so use it wizely and with caution.
+
 ## Troubleshooting
 
 - **Sync Fails**: Verify the Hyper-V host, credentials, script permissions, filter and group syntax.
